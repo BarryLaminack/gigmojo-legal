@@ -6,10 +6,10 @@
 <title>GigMoJo Support</title>
 <style>
 :root { color-scheme: light dark; --bg: #ffffff; --text: #1c1c1e; --muted: #5f5f66;
-  --rule: #e2e2e6; --accent: #1f7a4d; --code-bg: #f2f2f5; }
+  --rule: #e2e2e6; --accent: #9c352f; --code-bg: #f2f2f5; }
 @media (prefers-color-scheme: dark) {
   :root { --bg: #111113; --text: #ececf0; --muted: #a2a2ab; --rule: #2c2c31;
-    --accent: #5fd39a; --code-bg: #1e1e22; }
+    --accent: #ffafa5; --code-bg: #1e1e22; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text);
@@ -39,13 +39,15 @@ footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
 <p><a href="whats-new.html">See what's new in GigMoJo</a>.</p>
 <p>To help us help you, please include:</p>
 <ul><li>what you were doing and what happened;</li><li>a screenshot, if you can;</li><li>the <strong>app version</strong> shown at the bottom of Settings › About (<strong>Send Feedback</strong>, on the same screen, adds it for you).</li></ul>
-<p>Please don't send your Export My Data file unless we ask for it. It contains your saved records and preferences, including deleted items and publishing identifiers.</p>
+<p>Please don't send your Export My Data file or a backup folder unless we ask for it. They contain your saved records and preferences, including deleted items and publishing identifiers.</p>
 <hr>
 <h2>Common questions</h2>
 <p><strong>Where is my data stored?</strong> In the app on your phone. There's no account and no GigMoJo server. See the <a href="privacy.html">Privacy Policy</a> for exactly what leaves the app and when.</p>
-<p><strong>How do I keep a copy of my data?</strong> Settings › <strong>Export My Data</strong> creates a file with your gigs, expenses, contacts, jokes, notes, sets, chunks, recording details and settings. Choose <strong>Save to Files</strong> or <strong>Share…</strong> and keep it somewhere safe. The file doesn't include recording audio, attachments, the images in your jokes and notes, or your profile photo. To keep a recording's audio, open the recording and tap <strong>Export Audio</strong>.</p>
-<p><strong>Can I bring an export file back into the app?</strong> Partly. Settings › <strong>Import My Data</strong> can bring back jokes, notes and chunks: you choose the file and what to import, and deleted items in the file are left out. Gigs, contacts, sets, recordings, expenses and most settings can't be imported yet.</p>
-<p><strong>I deleted the app. Can I get my data back?</strong> We can't recover data from a deleted app; there's no copy on a GigMoJo server. Your exported files and exported audio are still yours, and your iPhone's own backups (iCloud or a computer) may let you restore the app, but that's Apple's process, not GigMoJo's. When updating GigMoJo, never delete the app first; install the new version over it.</p>
+<p><strong>How do I keep a copy of my data?</strong> Settings › <strong>Back Up</strong> saves everything in GigMoJo to a folder: your gigs, jokes, sets, notes, money, contacts and settings, and your recordings, pictures and attached files. Tap <strong>Back Up Now</strong>, pick a place, and keep GigMoJo open until it's done.</p>
+<ul><li>GigMoJo doesn't back up by itself. The date of your last backup is on the Back Up page.</li><li>A backup that's only on your iPhone is lost if you lose the phone. iCloud Drive keeps it somewhere else too, once your iPhone has uploaded it.</li><li>The folder has no password. Anyone who can open it can read it.</li><li>If a file couldn't be copied, GigMoJo tells you when the backup ends. A file over 500 MB is too big to back up. For a recording that big, open it and tap <strong>Export Audio</strong>.</li><li>You can delete old backups in the Files app.</li></ul>
+<p>For a smaller copy without recordings, pictures or files, use Settings › <strong>Export My Data</strong>.</p>
+<p><strong>Can I bring a backup or an export file back into the app?</strong> Partly. Settings › <strong>Import My Data</strong> can bring back jokes, notes and chunks: you choose the file and what to import, and deleted items in the file are left out. A joke, note or chunk you deleted in GigMoJo can't be brought back yet. In a backup folder, pick <strong>gigmojo-backup.json</strong>. Gigs, contacts, sets, recordings, expenses and most settings can't be imported yet. The recordings, pictures and files in a backup open right from its folder in the Files app.</p>
+<p><strong>I deleted the app. Can I get my data back?</strong> We can't recover data from a deleted app; there's no copy on a GigMoJo server. Your backup folders, exported files and exported audio are still yours, and your iPhone's own backups (iCloud or a computer) may let you restore the app, but that's Apple's process, not GigMoJo's. When updating GigMoJo, never delete the app first; install the new version over it.</p>
 <p><strong>My gig didn't show up on my calendar.</strong> Open the gig and look under <strong>Calendars</strong>. A gig goes on a calendar only when that calendar's switch is on. If something went wrong, its row says what and shows what to do (for example, <strong>Retry</strong> or <strong>Sign In</strong>). GigMoJo may also retry temporary problems, like no connection, on its own when you next open the app.</p>
 <p><strong>Google Calendar asks me to reconnect.</strong> Google sometimes ends a sign-in, for example if you remove GigMoJo's access in your Google account. Go to Settings › Publishing › <strong>Google Calendar</strong> and tap <strong>Connect Google Account</strong> (or <strong>Sign In Again</strong>), or open the gig and tap <strong>Sign In</strong> on its Google Calendar row. If neither button shows, close GigMoJo completely and open it again. You don't need to disconnect first.</p>
 <p><strong>What does Disconnect Google Account do?</strong> It signs GigMoJo out of Google and stops it using your Google Calendar. Your gigs always stay in GigMoJo. If any of them are on Google Calendar, GigMoJo first asks what to do with their events:</p>
